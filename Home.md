@@ -2,7 +2,7 @@
 
 | Name | Class ID | Email | Phone Number |
 | :------: | :------: | :------: | :------: |
-| Khalid Dhabbah| 6 | kmdk2t@mail.umkc.edu | 737-781-0393 |
+| Corey Doss    | 8 | cjdw94@mail.umkc.edu | 737-781-0393 |
 | Khalid Dhabbah| 6 | kmdk2t@mail.umkc.edu | 737-781-0393 |
 
 # Introduction
