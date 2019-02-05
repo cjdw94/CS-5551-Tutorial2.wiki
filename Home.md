@@ -48,8 +48,8 @@ The main code to get the data from HTML looks like This:
 ```sh
 $ {{result.current_observation.pressure_in}}
 ```
--Result: is a variable that we used for getting the data.
--current_observation.pressure_in: is the data that we called from the JSON file, and here we wanted to show the pressure.
+- Result: is a variable that we used for getting the data.
+- current_observation.pressure_in: is the data that we called from the JSON file, and here we wanted to show the pressure.
 # Results
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/result1.JPG)
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/result2.JPG)
