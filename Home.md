@@ -28,8 +28,6 @@ $ import {HttpClient} from '@angular/common/http';
 ```
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/1-1.JPG)
 
-# Source Code
-
 # Results
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/result1.JPG)
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/result2.JPG)
