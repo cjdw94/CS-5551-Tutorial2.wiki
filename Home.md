@@ -19,6 +19,9 @@ and add it to @NgModule
   bootstrap:    [ AppComponent ]
 })
 ```
+as it is shown in the next image:
+![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/1-1.JPG) 
+
 Then we add the component HttpClient in app.component.ts.
 ```sh
 $ import {HttpClient} from '@angular/common/http';
