@@ -44,7 +44,7 @@ show() {
       });
   }
 ```
-The main code to get the data from HTML looks like This:
+The main code to get the data from HTML looks like this:
 ```sh
 $ {{result.current_observation.pressure_in}}
 ```
