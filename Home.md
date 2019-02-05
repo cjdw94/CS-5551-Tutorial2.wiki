@@ -28,6 +28,28 @@ $ import {HttpClient} from '@angular/common/http';
 ```
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/1-1.JPG)
 
+Here is the function that we used to get data from the server using JSON.
+```sh
+show() {
+    this.http.get('https://api.wunderground.com/api/4bbbc25f4f5946dd/conditions/q/' + this.state + '/' + this.city + '.json')
+      .subscribe((result) => {
+        this.result = result;
+        console.log(this.result);
+
+      });
+    this.http.get('https://api.wunderground.com/api/36b799dc821d5836/hourly/q/' + this.state + '/' + this.city + '.json')
+      .subscribe((result2) => {
+        this.result2 = result2;
+        console.log(this.result2);
+      });
+  }
+```
+The main code to get the data from HTML looks like This:
+```sh
+$ {{result.current_observation.pressure_in}}
+```
+Result: is a variable that we used for getting the data.
+urrent_observation.pressure_in: is the data that we called from the JSON file, and here we wanted to show the pressure.
 # Results
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/result1.JPG)
 ![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/result2.JPG)
