@@ -1,6 +1,6 @@
 # Students Information
 
-| Name | Class ID | Email | Phone Number |
+| Name | Class ID | Email |
 | :------: | :------: | :------: | :------: |
 | Corey Doss    | 8 | cjdw94@mail.umkc.edu |
 | Khalid Dhabbah| 6 | kmdk2t@mail.umkc.edu |
