@@ -20,7 +20,7 @@ and add it to @NgModule
 })
 ```
 as it is shown in the next image:
-![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/4.JPG) 
+![image1](https://raw.githubusercontent.com/cjdw94/CS-5551-Tutorial2/master/img/3.JPG) 
 
 Then we add the component HttpClient in app.component.ts.
 ```sh
